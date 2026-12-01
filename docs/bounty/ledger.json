@@ -74627,6 +74627,644 @@
         "delta": 1
       },
       "id": "evt_49acae6b5029"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2885,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1477（fix(world)：anchor circular fits and score vertical residuals——外部贡献者 STARDUSTLC666）——pytest 守卫 6 函数基线 6/6 红（时间锚错位/大纪元奇异/竖直残差缺席 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2885
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_ccaa0b71adff"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2886,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1478（fix(core)：limit newborn decay to comparable post-birth time——外部贡献者 STARDUSTLC666）——pytest 守卫 10 函数（参数化展开 48 用例）基线 25 红（新生行被出生 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2886
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_4cc2f3b9c3f1"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2887,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1479（fix(world)：preserve free-flight velocity without collision contact——外部贡献者 STARDUSTLC666）——pytest 守卫 13 函数（6 处参数化 41 用例）基线 32  shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2887
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_057c0e9d9bb4"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2888,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1481（fix(nn)：respect odd-r geometry in HexGrid neighbors——外部贡献者 STARDUSTLC666）——pytest 守卫 6 函数（7 处参数化 30 用例）基线 19 红（odd_r 邻居错行偏移缺失 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2888
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_aa7a53c245c3"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2889,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1482（fix(world)：reanchor dynamics after translation commands——外部贡献者 STARDUSTLC666）——pytest 守卫 21 函数（8 处参数化 61 用例）基线 58 红（命令 resume shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2889
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_ba21d942d06a"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2890,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1485（fix(world)：detach obsolete simulation loop when replacing the world model——外部贡献者 STARDUSTLC666）——pytest 守卫 3 函数基线判别红（模型换代后旧推演 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2890
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_17fd2d4f99e6"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2891,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1480（fix(nn)：cover complete spatial partitions with area-aware evidence gates——外部贡献者 STARDUSTLC666）——pytest 守卫 10 函数（7 处参数化 70 用例） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2891
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_16cafcdbe5af"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2892,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1484（fix(world)：拒绝运动组合历史和可见锚点中的非有限坐标——外部贡献者 STARDUSTLC666）——pytest 守卫 9 函数（3 处参数化 18 用例）基线 16 红（非有限坐标拒绝闸缺席，14 案 DID NOT RAISE 实锤）→ shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2892
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_55ccee15d0b5"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2893,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1490（fix(world)：apply center offset to autoframe mesh corners——外部贡献者 STARDUSTLC666）——pytest 守卫 4 函数基线 3 红（可见面分支平移不变性失真+角点偏移缺失 49.2 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2893
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_f1d921c7d13b"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2894,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1487（fix(world)：preserve coordinate frame in world priors——外部贡献者 STARDUSTLC666）——pytest 守卫 5 函数（4 处参数化 9 用例）基线 5 红（恢复经验坐标口径丢失，roun shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2894
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_7732ccbd9024"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2895,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1489（fix(world)：reject prior restores with mismatched scene size——外部贡献者 STARDUSTLC666）——扩展守卫新增 4 函数（19 新案，基线红 15）基线 15 红（尺寸失配先验静默恢 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2895
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_ba667a36d3cd"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2896,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：lingshu PR #1491（fix(world)：index mesh3d smooth normals via face.vn——外部贡献者 STARDUSTLC666）——pytest 守卫 5 函数基线 4 红（face.vn 场景 IndexError 越界×2+着色失 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2896
+      ],
+      "project": "lingshu",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_cae43c062acd"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2897,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1008（perf(bm25)：upgrade _rank_blocks to Exact Block-Max WAND pivot-skipping——外部贡献者 STARDUSTLC666）——unittest 守卫 6 方法基线 2 红（WAND  shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2897
+      ],
+      "project": "memory",
+      "impact": "A",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_23ebd987f558"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2898,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1007（perf(forgetting)：exact rare-first prefix-filter bigram index for redundancy()——外部贡献者 STARDUSTLC666）——unittest 守卫 7 方法基线 5  shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2898
+      ],
+      "project": "memory",
+      "impact": "A",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_d32de4892d74"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2899,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1012（fix(mdcg,web)：add _flush_gen reload retry, in-flight pending_dirty, and console_web CSRF/Origin/logger hardening——外部贡献者 ST shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2899
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_080709d92622"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2900,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1013（fix(security,mcp)：harden hottier, sustain tick hook, private-domain filters & regressions——外部贡献者 STARDUSTLC666）——独立脚本守卫 55 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2900
+      ],
+      "project": "memory",
+      "impact": "A",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_688eb8d7cf0a"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2901,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1014（fix(security)：block decided_by/reviewed_by self-attestation bypass in dual-review and Tier-3 writegate (Refs #1009)——外部贡献者 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2901
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_81b81518e112"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2902,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "easy",
+      "delta": 1,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1017（fix(test)：repair H-4a-8 & H-4a-10 --mutate self-verification and enforce anchor uniqueness——外部贡献者 STARDUSTLC666）——--mutate shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2902
+      ],
+      "project": "memory",
+      "impact": "C",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 1,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 1.0,
+        "delta": 1
+      },
+      "id": "evt_0f822cdc587c"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2903,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "easy",
+      "delta": 1,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1016（perf(test)：eliminate O(N^2) scope_aliases & _SCAN_CACHE thrashing in test_h4_sustain_snapshot——外部贡献者 STARDUSTLC666）——双腿功能全 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2903
+      ],
+      "project": "memory",
+      "impact": "C",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 1,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 1.0,
+        "delta": 1
+      },
+      "id": "evt_e0927fce11ba"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2904,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1018（fix(md_cg)：guard remaining unlocked self._dirty sites under _dirty_lock (#1011)——外部贡献者 STARDUSTLC666）——独立脚本守卫 32 检查项（四族）基线 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2904
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_83b9feaab179"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2905,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "hard",
+      "delta": 6,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1023（feat(recall)：配额并集融合 fusion=union/auto（#1005 补充②）——维护者 FuRongJun-1999 本人 PR）——新守卫 26 检查项基线 AttributeError 新面崩溃（union_fuse 整 shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2905
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 6,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 6.0,
+        "delta": 6
+      },
+      "id": "evt_6ad4985a10db"
+    },
+    {
+      "ts": "2026-12-01T04:48:17Z",
+      "issue": 2906,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "MWHWX",
+      "difficulty": "easy",
+      "delta": 1,
+      "reason": "wei-hu-he-shi: 第三方独立复验：dsh-memory PR #1019（test(query_excerpt)：scrub MDCG_* credentials before spawning stdio mcp_server——维护者 FuRongJun-1999 本人 PR）——污染注入判别复现：真基线 1 f shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2906
+      ],
+      "project": "memory",
+      "impact": "C",
+      "day": "2026-12-01",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 1,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 1.0,
+        "delta": 1
+      },
+      "id": "evt_1501d30409ea"
     }
   ]
 }

@@ -616,8 +616,8 @@
    "rounds": 1
   },
   {
-   "difficulty": "easy",
-   "difficulty_base": 1,
+   "difficulty": "hard",
+   "difficulty_base": 6,
    "evidence_strength": true,
    "impact_grade": "B",
    "issues": [
@@ -791,19 +791,31 @@
     2880,
     2881,
     2882,
-    2883
+    2883,
+    2885,
+    2886,
+    2887,
+    2888,
+    2889,
+    2890,
+    2891,
+    2892,
+    2893,
+    2894,
+    2895,
+    2896
    ],
    "login": "MWHWX",
    "project": "lingshu",
    "quality_E": null,
-   "reputation_delta": 519,
+   "reputation_delta": 591,
    "rounds": 1
   },
   {
-   "difficulty": "medium",
-   "difficulty_base": 3,
+   "difficulty": "easy",
+   "difficulty_base": 1,
    "evidence_strength": true,
-   "impact_grade": "B",
+   "impact_grade": "C",
    "issues": [
     1532,
     1535,
@@ -950,12 +962,22 @@
     2772,
     2773,
     2774,
-    2775
+    2775,
+    2897,
+    2898,
+    2899,
+    2900,
+    2901,
+    2902,
+    2903,
+    2904,
+    2905,
+    2906
    ],
    "login": "MWHWX",
    "project": "memory",
    "quality_E": null,
-   "reputation_delta": 417,
+   "reputation_delta": 462,
    "rounds": 1
   },
   {

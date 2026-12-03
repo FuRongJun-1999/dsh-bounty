@@ -75265,6 +75265,35 @@
         "delta": 1
       },
       "id": "evt_1501d30409ea"
+    },
+    {
+      "ts": "2026-12-03T01:40:08Z",
+      "issue": 71,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "michaelwoolum50-cmyk",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "promo delivery via PR #447 (merged bf91acc): 4 channels actually published, readings with API sources, check_links 16 pass / 0 fail at delivery time. settled retroactively.",
+      "pr": 447,
+      "covers": [
+        71
+      ],
+      "project": "bounty_site",
+      "impact": "B",
+      "day": "2026-12-03",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_973e2088885c"
     }
   ]
 }

@@ -307,8 +307,8 @@
       "difficulty": "medium",
       "score": 3,
       "form": "PR（材料）＋ 读数可随 PR 附上",
-      "status": "open",
-      "owner": "",
+      "status": "done",
+      "owner": "michaelwoolum50-cmyk",
       "issue": 71,
       "issue_note": "#71 **保留在 issue 通道**：@michaelwoolum50-cmyk 于 2026-10-12T14:56:30Z 提交 Proposed fix（非认领）。**曾于 15:31 被误关，已恢复。**",
       "acceptance": [
@@ -336,6 +336,10 @@
         {
           "date": "2026-10-15",
           "note": "**维护者裁决两份在办提案（均不构成交付，本悬赏维持 open）。** ① @michaelwoolum50-cmyk（2026-10-12，自陈为非认领的 Proposed fix）：提交的是 `docs/promo/example_v0.1.md` **占位示例稿** —— 三个渠道全是 `https://example.com/channelN`，读数（100 stars/500 views/200 shares/50 comments…）为**示例数值且日期为 2023** ⇒ **不受理（非交付）**；请先在本 issue 评论 `/claim` 取得租约，再按验收标准交付。② @valmir5522（2026-10-13，自陈 `scripts/check_links.py` Exit Code 0）：**返工**，四处不达标 —— (a) 「渠道」三条是 `https://github.com`、`https://github.com/issues/71`、`https://instagram.com`，**均为站点根或非法路径**（issue 的合法形态是 `https://github.com/<owner>/<repo>/issues/71`），不是「实际发布链接」；(b) 第三条渠道自陈「Meu Instagram」为个人渠道且无**帖文永久链接**；(c) 读数（128 stars/550 views/65 views）标注来源为「页面 GitHub 实时读数」，但**未给任何可查链接或 API 调用与输出**，不满足「读数须附来源」；(d) 验收标准要求「链接校验脚本须带**守卫（≥3 条断言 ＋ 定点变异自证）**」，而交付只给了一句 Exit Code 0，**无守卫、无变异证据**。⇒ 请补齐 (a)–(d) 后重交。"
+        },
+        {
+          "date": "2026-12-03",
+          "note": "**结算：done（效力追溯至交付时）。** PR #447 已合并（`bf91acc`），交付物 `docs/promo/lingshu-ecosystem_v0.1.md`（21 KB）＋ `scripts/check_links.py`（新建，164 行，G1–G5 五条守卫）＋ `docs/promo/evidence/` 9 份原始证据齐备。四渠道均为实际发布，读数附 API 来源（含如实报 0 与「未取到读数＋原因」）。交付时门禁日志 `evidence/check-links-pass.log` 记录 **16 条链接全 200 / 0 失败**。状态自 `open` 置为 `done`，同时修掉此前「标签 bounty:delivered ／ 真源 open ／ PR 已合并」三方不一致（该冲突由 @qingfengyu153781-star 于 2026-10-18 报出、此前无人收口）。**已知衰减**：结算当日复跑 `check_links.py` 得 rc=1 —— 渠道 2/3（贡献者自有 GitHub 仓与其 Discussions）已 404、渠道 1（Telegra.ph）本机网络不可达；渠道 4 仍 200。逐条取证见 #71 结算回执。衰减属交付后外部资源失效，不改变交付时已达成的事实，故本次不降分；失效处置规则另立 issue。"
         }
       ]
     }

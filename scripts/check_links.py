@@ -114,9 +114,108 @@ def mutate_first(urls):
     return broken, mutated
 
 
+# --- 四态判定（#2907）：把「已消失」与「测不到」分开 -------------------------
+#
+# 背景：G4 可达守卫把一切非 2xx 一律当失败。2026-11 结算 #71 时实测——渠道链接里有
+# 404（贡献者删了自有仓）也有「本机连不上」（Telegra.ph 超时），两者被同一条判据
+# 记成「链接坏了」。本机测不到 ≠ 人家删了；混为一谈会误伤诚实交付者。
+#
+# 四态：
+#   ALIVE    终态 2xx，且未被重定向到别处
+#   MOVED    终态 2xx，但重定向到了另一个 URL（链接还活着，但该更新）
+#   GONE     **只有 404 / 410 才判 GONE** —— 这是「已消失」的唯一确证
+#   UNKNOWN  其余一切：DNS/超时/TLS 失败、401/403/429/5xx、无法解析的响应
+#
+# 判定原则：** accusing 要证据 **。拿不到确证就 UNKNOWN，不判死。
+
+ALIVE = "ALIVE"
+GONE = "GONE"
+MOVED = "MOVED"
+UNKNOWN = "UNKNOWN"
+
+#: 只有这两个状态码算「确证已消失」。
+GONE_CODES = (404, 410)
+
+
+class _Resp(object):
+    """响应快照——classify() 只认这两个字段，故可注入替身（守卫不触网）。"""
+    __slots__ = ("status", "final_url")
+
+    def __init__(self, status, final_url):
+        self.status = status
+        self.final_url = final_url
+
+
+def _default_fetch(url, method):
+    """真实 HTTP。返回 _Resp；4xx/5xx 归一成状态码而不是抛异常。"""
+    safe = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%")
+    req = urllib.request.Request(safe, method=method,
+                                 headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            return _Resp(resp.status, resp.geturl())
+    except urllib.error.HTTPError as exc:
+        return _Resp(exc.code, url)
+
+
+def _norm(url):
+    return url.rstrip("/")
+
+
+def classify(url, fetch=None):
+    """四态判定。返回 (state, detail)。fetch 可注入（默认真实 HTTP）。
+
+    405/501 的 HEAD 会回退 GET —— 与 probe() 的老行为保持一致。
+    """
+    fetch = fetch or _default_fetch
+    for method in ("HEAD", "GET"):
+        try:
+            resp = fetch(url, method)
+        except Exception as exc:          # DNS / TLS / 超时 / 连接被拒
+            return UNKNOWN, "%s: %s" % (type(exc).__name__, str(exc)[:80])
+        status = resp.status
+        if status in (405, 501) and method == "HEAD":
+            continue                      # 该站不支持 HEAD，换 GET 再来
+        if 200 <= status < 400:
+            final = getattr(resp, "final_url", None) or url
+            if _norm(final) != _norm(url):
+                return MOVED, "HTTP %d -> %s" % (status, final)
+            return ALIVE, "HTTP %d" % status
+        if status in GONE_CODES:
+            return GONE, "HTTP %d" % status
+        return UNKNOWN, "HTTP %d" % status   # 403/429/5xx 等：无法确证存亡
+    return UNKNOWN, "HEAD 与 GET 均未被接受"
+
+
+def run_classify(urls):
+    """--classify：逐条打四态并汇总。有 GONE 则退出 1；只 UNKNOWN 则 0。
+
+    为什么 UNKNOWN 不判红：它是「本机拿不到确证」，不是「资源已消失」。
+    把它判红就等于把网络故障算成贡献者的过错——正是 #2907 要修的那件事。
+    """
+    counts = {ALIVE: 0, MOVED: 0, GONE: 0, UNKNOWN: 0}
+    for url in sorted(set(urls)):
+        state, why = classify(url)
+        counts[state] += 1
+        print("  %-7s %-30s %s" % (state, why[:30], url))
+    print("")
+    print("ALIVE=%d  MOVED=%d  GONE=%d  UNKNOWN=%d"
+          % (counts[ALIVE], counts[MOVED], counts[GONE], counts[UNKNOWN]))
+    if counts[GONE]:
+        print("✗ 有 %d 条确证已消失（404/410）" % counts[GONE])
+        return 1
+    if counts[MOVED]:
+        print("! 有 %d 条被重定向——链接仍可用，建议更新为终点 URL" % counts[MOVED])
+    if counts[UNKNOWN]:
+        print("? 有 %d 条无法确证（网络/鉴权/限流），不判死、不计为失效" % counts[UNKNOWN])
+    print("✓ 无确证已消失的链接")
+    return 0
+
+
 def main(argv):
-    args = [a for a in argv if a != "--mutate"]
+    args = [a for a in argv if a not in ("--mutate", "--classify")]
     mutate = "--mutate" in argv
+    classify_mode = "--classify" in argv
     if len(args) != 1:
         print("用法：python -X utf8 scripts/check_links.py <目录> [--mutate]")
         return 2
@@ -135,6 +234,9 @@ def main(argv):
 
     print("扫描 %d 个文件，提取链接 %d 条（去重 %d 条）"
           % (len(md_files), len(urls), len(set(urls))))
+
+    if classify_mode:
+        return run_classify(urls)
 
     if mutate:
         broken, mutated = mutate_first(urls)

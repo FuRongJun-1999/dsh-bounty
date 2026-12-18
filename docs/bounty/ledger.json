@@ -75294,6 +75294,151 @@
         "delta": 3
       },
       "id": "evt_973e2088885c"
+    },
+    {
+      "ts": "2026-12-18T06:09:09Z",
+      "issue": 2908,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "yunluo4444",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "wei-hu-he-shi: [intake 输入][缺陷] s5 起点时间用 Date.now()，重启后同一会话会换 id（dsh-memory #1119） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2908
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-18",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_8c30bafae1e4"
+    },
+    {
+      "ts": "2026-12-18T06:09:09Z",
+      "issue": 2909,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "sufancy",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "wei-hu-he-shi: 【测评报告】dsh-brain v0.3.0 安装快测 · 安全六威胁审计（会话原话落盘 + 6 段系统提示注入；向量走本地 Ollama） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2909
+      ],
+      "project": "bench",
+      "impact": "B",
+      "day": "2026-12-18",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_35f250ba71a0"
+    },
+    {
+      "ts": "2026-12-18T06:09:09Z",
+      "issue": 2910,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "sufancy",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "wei-hu-he-shi: 【测评报告】dsh-memory-domains v0.3.1 安装快测 · 安全六威胁审计（接口走宿主登录闸，本系列第一件真正鉴权） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2910
+      ],
+      "project": "memory",
+      "impact": "B",
+      "day": "2026-12-18",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_c08283dc66f2"
+    },
+    {
+      "ts": "2026-12-18T06:09:09Z",
+      "issue": 2911,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "sufancy",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "wei-hu-he-shi: 【测评报告】dsh-persistent-memory v1.0.0 安装快测 · 安全六威胁审计（无鉴权接口可读写删记忆，且直接进系统提示） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2911
+      ],
+      "project": "bench",
+      "impact": "B",
+      "day": "2026-12-18",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_3079b90a3b72"
+    },
+    {
+      "ts": "2026-12-18T06:09:09Z",
+      "issue": 2912,
+      "action": "settle",
+      "actor": "FuRongJun-1999",
+      "holder": "sufancy",
+      "difficulty": "medium",
+      "delta": 3,
+      "reason": "wei-hu-he-shi: 【测评报告】dsh-umem-one v0.2.1 安装快测 · 安全六威胁审计（宿主跳过整个插件：bundle 声明格式不对；自学习硬编码作者 M 盘路径） shen-li. retro round=1.",
+      "pr": null,
+      "covers": [
+        2912
+      ],
+      "project": "bench",
+      "impact": "B",
+      "day": "2026-12-18",
+      "formula": {
+        "rule": "v1.0",
+        "kind": "complete",
+        "base": 3,
+        "rounds": 2,
+        "round": 1,
+        "num": 2,
+        "den": 2,
+        "raw": 3.0,
+        "delta": 3
+      },
+      "id": "evt_fa02a4352735"
     }
   ]
 }
